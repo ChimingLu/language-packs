@@ -1,0 +1,1 @@
+{"@format":"cadcraft-lang-layer","@layer":"addon.climate-futures","@locale":"zh-Hans","s":{"data.nex":["NASA NEX-GDDP-CMIP6，降尺度的CMIP6模式输出（每个模式为CC BY 4.0）；全球海平面：IPCC AR6","514bd4275822"],"data.sample":["示例包：三个地点，一个模式，每个时段五年。不用于设计。","ca8d4350493c"]}}
