@@ -10,7 +10,7 @@ Layers: `core`, `studio`, `desktop`, `lib.<prefix>` (words shared by several app
 The hash is the first 12 hex characters of the SHA-256 of the English sentence the entry translates. A build only takes an entry when
 its own English hashes the same, so a pack never shows a translation of a sentence the build does not have.
 
-Pack version of this snapshot: 2026.11.29.0907. The apps fetch packs from getcadcraft.com; this repository is the open, reviewable copy.
+Pack version of this snapshot: 2026.12.01.2209. The apps fetch packs from getcadcraft.com; this repository is the open, reviewable copy.
 
 ## Drafts
 
@@ -43,8 +43,8 @@ that changes the translation in the layer file and leaves the hash alone.
 | fi | Suomi | 78,141 |
 | fil | Filipino | 78,226 |
 | fr | Français | 78,141 |
-| gl | gl | 78,226 |
-| gn | gn | 78,222 |
+| gl | Galego | 78,225 |
+| gn | Avañeʼẽ | 78,221 |
 | he | עברית | 78,141 |
 | hi | हिन्दी | 78,141 |
 | hr | Hrvatski | 78,141 |
