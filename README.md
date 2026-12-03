@@ -10,7 +10,7 @@ Layers: `core`, `studio`, `desktop`, `lib.<prefix>` (words shared by several app
 The hash is the first 12 hex characters of the SHA-256 of the English sentence the entry translates. A build only takes an entry when
 its own English hashes the same, so a pack never shows a translation of a sentence the build does not have.
 
-Pack version of this snapshot: 2026.12.01.2209. The apps fetch packs from getcadcraft.com; this repository is the open, reviewable copy.
+Pack version of this snapshot: 2026.12.03.0435. The apps fetch packs from getcadcraft.com; this repository is the open, reviewable copy.
 
 ## Drafts
 
@@ -22,81 +22,81 @@ that changes the translation in the layer file and leaves the hash alone.
 
 | Locale | Language | Keys |
 |---|---|---|
-| af | Afrikaans | 78,226 |
-| am | አማርኛ | 78,222 |
-| ar | العربية | 78,141 |
-| az | Azərbaycanca | 78,226 |
-| be | Беларуская | 78,226 |
-| bg | Български | 78,226 |
-| bn | বাংলা | 78,141 |
-| bs | Bosanski | 78,226 |
-| ca | Català | 78,141 |
-| cs | Čeština | 78,141 |
-| da | Dansk | 78,141 |
-| de | Deutsch | 78,141 |
-| dv | ދިވެހި | 78,222 |
-| el | Ελληνικά | 78,141 |
-| es-ES | Español (España) | 78,141 |
-| es-MX | Español (México) | 78,330 |
-| et | Eesti | 78,226 |
-| fa | فارسی | 78,141 |
-| fi | Suomi | 78,141 |
-| fil | Filipino | 78,226 |
-| fr | Français | 78,141 |
-| gl | Galego | 78,225 |
-| gn | Avañeʼẽ | 78,221 |
-| he | עברית | 78,141 |
-| hi | हिन्दी | 78,141 |
-| hr | Hrvatski | 78,141 |
-| hu | Magyar | 78,141 |
-| hy | Հայերեն | 78,226 |
-| id | Bahasa Indonesia | 78,141 |
-| is | Íslenska | 78,226 |
-| it | Italiano | 78,194 |
-| ja | 日本語 | 78,141 |
-| ka | ქართული | 78,226 |
-| kk | Қазақша | 78,226 |
-| km | ខ្មែរ | 78,222 |
-| ko | 한국어 | 78,141 |
-| ky | Кыргызча | 78,226 |
-| lo | ລາວ | 78,222 |
-| lt | Lietuvių | 78,226 |
-| lv | Latviešu | 78,226 |
-| mk | Македонски | 78,226 |
-| mn | Монгол | 78,226 |
-| mr | मराठी | 78,226 |
-| ms | Bahasa Melayu | 78,141 |
-| my | မြန်မာ | 78,137 |
-| nb | Norsk bokmål | 78,141 |
-| ne | नेपाली | 78,226 |
-| nl | Nederlands | 78,141 |
-| pl | Polski | 78,141 |
-| ps | پښتو | 78,222 |
-| pt-BR | Português (Brasil) | 81,569 |
-| pt-PT | Português (Portugal) | 78,141 |
-| ro | Română | 78,141 |
-| ru | Русский | 78,141 |
-| si | සිංහල | 78,222 |
-| sk | Slovenčina | 78,141 |
-| sl | Slovenščina | 78,141 |
-| so | Soomaali | 78,226 |
-| sq | Shqip | 78,226 |
-| sr-Cyrl | Српски (ћирилица) | 78,227 |
-| sr-Latn | Srpski (latinica) | 78,226 |
-| sv | Svenska | 78,141 |
-| sw | Kiswahili | 78,222 |
-| ta | தமிழ் | 78,141 |
-| te | తెలుగు | 78,226 |
-| tg | Тоҷикӣ | 78,226 |
-| th | ไทย | 78,141 |
-| tr | Türkçe | 78,141 |
-| uk | Українська | 78,141 |
-| ur | اردو | 78,141 |
-| uz | Oʻzbekcha | 78,226 |
-| vi | Tiếng Việt | 78,141 |
-| zh-Hans | 简体中文 | 81,569 |
-| zh-Hant | 繁體中文 | 78,141 |
-| zu | isiZulu | 78,222 |
+| af | Afrikaans | 78,211 |
+| am | አማርኛ | 78,207 |
+| ar | العربية | 78,126 |
+| az | Azərbaycanca | 78,211 |
+| be | Беларуская | 78,211 |
+| bg | Български | 78,211 |
+| bn | বাংলা | 78,126 |
+| bs | Bosanski | 78,211 |
+| ca | Català | 78,126 |
+| cs | Čeština | 78,126 |
+| da | Dansk | 78,126 |
+| de | Deutsch | 78,126 |
+| dv | ދިވެހި | 78,207 |
+| el | Ελληνικά | 78,126 |
+| es-ES | Español (España) | 78,126 |
+| es-MX | Español (México) | 78,428 |
+| et | Eesti | 78,211 |
+| fa | فارسی | 78,126 |
+| fi | Suomi | 78,126 |
+| fil | Filipino | 78,211 |
+| fr | Français | 78,126 |
+| gl | Galego | 82,134 |
+| gn | Avañeʼẽ | 82,134 |
+| he | עברית | 78,126 |
+| hi | हिन्दी | 78,126 |
+| hr | Hrvatski | 78,126 |
+| hu | Magyar | 78,126 |
+| hy | Հայերեն | 78,211 |
+| id | Bahasa Indonesia | 78,126 |
+| is | Íslenska | 78,211 |
+| it | Italiano | 78,179 |
+| ja | 日本語 | 78,126 |
+| ka | ქართული | 78,211 |
+| kk | Қазақша | 78,211 |
+| km | ខ្មែរ | 78,207 |
+| ko | 한국어 | 78,126 |
+| ky | Кыргызча | 78,211 |
+| lo | ລາວ | 78,207 |
+| lt | Lietuvių | 78,211 |
+| lv | Latviešu | 78,211 |
+| mk | Македонски | 78,211 |
+| mn | Монгол | 78,211 |
+| mr | मराठी | 78,211 |
+| ms | Bahasa Melayu | 78,126 |
+| my | မြန်မာ | 78,122 |
+| nb | Norsk bokmål | 78,126 |
+| ne | नेपाली | 78,211 |
+| nl | Nederlands | 78,126 |
+| pl | Polski | 78,126 |
+| ps | پښتو | 78,207 |
+| pt-BR | Português (Brasil) | 81,554 |
+| pt-PT | Português (Portugal) | 78,126 |
+| ro | Română | 78,126 |
+| ru | Русский | 78,126 |
+| si | සිංහල | 78,207 |
+| sk | Slovenčina | 78,126 |
+| sl | Slovenščina | 78,126 |
+| so | Soomaali | 78,211 |
+| sq | Shqip | 78,211 |
+| sr-Cyrl | Српски (ћирилица) | 78,212 |
+| sr-Latn | Srpski (latinica) | 78,211 |
+| sv | Svenska | 78,126 |
+| sw | Kiswahili | 78,207 |
+| ta | தமிழ் | 78,126 |
+| te | తెలుగు | 78,211 |
+| tg | Тоҷикӣ | 78,211 |
+| th | ไทย | 78,126 |
+| tr | Türkçe | 78,126 |
+| uk | Українська | 78,126 |
+| ur | اردو | 78,126 |
+| uz | Oʻzbekcha | 78,211 |
+| vi | Tiếng Việt | 78,126 |
+| zh-Hans | 简体中文 | 81,554 |
+| zh-Hant | 繁體中文 | 78,126 |
+| zu | isiZulu | 78,207 |
 
 ## License
 
